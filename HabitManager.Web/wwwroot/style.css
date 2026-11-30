@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+:root { font: 16px/1.55 system-ui, sans-serif; color: #172f29; background: #f3f5ef; }
+body { margin: 0; }
+main { max-width: 760px; margin: auto; padding: 2rem 1rem 4rem; }
+header { background: #173c32; color: white; padding: 1.5rem; border-radius: 1rem; margin-bottom: 1rem; }
+h1, h2, p { margin: 0 0 .6rem; }
+nav, .actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+button, input, select, textarea { font: inherit; }
+button { padding: .5rem .85rem; border: 1px solid #879f94; background: white; color: inherit; border-radius: .55rem; cursor: pointer; }
+button.primary, button[aria-pressed=true] { color: white; background: #235544; border-color: #235544; }
+button:disabled { opacity: .55; cursor: default; }
+article, form, #detail, #account:not([hidden]) { background: white; border: 1px solid #d5dfd6; padding: 1rem; border-radius: .8rem; margin-bottom: .7rem; }
+#status { min-height: 1.6em; margin: .7rem 0; }
+#status.error { color: #972e27; }
+form > label { display: grid; margin: .6rem 0; }
+fieldset { margin: .6rem 0; border: 1px solid #879f94; }
+fieldset label { display: inline-block; margin-right: .9rem; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #36745f; outline-offset: 3px; }
